@@ -28,7 +28,7 @@
     var path = location.pathname + location.search;
     var referrer = document.referrer || '';
     var url =
-      'https://brosites.lovable.app/api/public/px/' +
+      'https://leads.agents.olsenbro.com/api/public/px/' +
       encodeURIComponent(siteId) +
       '.gif?p=' + encodeURIComponent(path) +
       '&r=' + encodeURIComponent(referrer) +

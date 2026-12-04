@@ -27,7 +27,7 @@ Copy `js/site-config.example.js` as a reference template.
 
 For local testing without Vercel, set `forms.siteId` directly in `js/site-config.js` (see `.env.example`).
 
-Lead forms POST to `https://brosites.lovable.app/api/public/leads/{siteId}` via `js/main.js`. On success, visitors are redirected to `/thank-you/`.
+Lead forms POST to `https://leads.agents.olsenbro.com/api/public/leads/{siteId}` via `js/main.js`. On success, visitors are redirected to `/thank-you/`.
 
 **Lead tracking fields** (page URL, landing page, city page, UTM params, gclid, etc.) are included in the lead payload automatically on every `.lead-form` submit.
 

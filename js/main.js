@@ -325,7 +325,7 @@
     }
 
     var payload = buildLeadPayload(form);
-    var endpoint = 'https://brosites.lovable.app/api/public/leads/' + encodeURIComponent(siteId);
+    var endpoint = 'https://leads.agents.olsenbro.com/api/public/leads/' + encodeURIComponent(siteId);
     setSubmitting(form, true);
 
     fetch(endpoint, {
